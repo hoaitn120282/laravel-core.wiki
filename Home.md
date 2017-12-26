@@ -9,7 +9,7 @@ QSoft is designed to run on a machine with PHP 5.5.9 and MySQL 5.5.
 * PDO PHP Extension
 * Mbstring PHP Extension
 * Tokenizer PHP Extension
-Composer installed to load the dependencies of QSoft CMS.
+* Composer installed to load the dependencies of QSoft CMS.
 
 ## Installing
  Please check the system requirements before installing QSoft CMS.
