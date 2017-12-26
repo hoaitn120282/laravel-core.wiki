@@ -33,4 +33,5 @@ For development, you can simply run: php artisan serve
 ## Administrator Panel
 Url: Your-Host/admin
 Superuser :
-Username : henry.tran@qsoft.com.vn
+* Username : henry.tran@qsoft.com.vn
+* Password : Admin@123456!
