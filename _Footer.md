@@ -1,1 +1,1 @@
-Copyright © 2015-2017 QSoft Vietnam Corporation
+Copyright © 2015-2017 HoaiTN
